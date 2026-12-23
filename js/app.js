@@ -1124,6 +1124,7 @@
     var cloudCard =
       '<div class="card"><div class="card-head"><h3>Cloud Sync (Firebase)</h3></div>'
       + '<p class="hint" style="margin-bottom:12px">Optional. Paste your <b>firebaseConfig</b> (Firebase console → Project Settings → Your apps → SDK setup) and sign in with Email/Password (enable it in Firebase Authentication). Your data also stays safe in this browser.</p>'
+      + '<p class="hint" style="margin-bottom:12px;color:var(--amber-deep)">Firestore rule required: <code>allow read, write: if request.auth != null;</code> (else sync is blocked).</p>'
       + '<label class="lock-label">firebaseConfig (JSON)</label>'
       + '<textarea id="fbConfig" rows="5" placeholder=\'{"apiKey":"...","authDomain":"...","projectId":"..."}\'>' + esc(fbCfg) + '</textarea>'
       + '<div class="form-grid" style="margin-top:10px">'
